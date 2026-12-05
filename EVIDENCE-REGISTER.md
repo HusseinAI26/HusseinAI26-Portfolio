@@ -1,6 +1,6 @@
 # Evidence Register
 
-Prepared: 5 December 2026  
+Prepared: 5 December 2026 (latest visible repository activity checked)  
 Candidate branch: `review/evidence-refresh-2026-12-05`  
 Purpose: separate evidence that a public reviewer can inspect from internal project notes that remain behind private repository permissions.
 
@@ -31,11 +31,11 @@ The following findings were checked against repository files or commit records d
 
 | Project | Internal evidence checked | Public-review limitation |
 |---|---|---|
-| ClipHub | Project plan, feature evidence notes, and recent commit history. The 1 December commit records an E2E harness, UI changes, and a Windows setup script. | Repository and test evidence are private; a public evaluator cannot inspect the implementation or rerun tests. |
+| ClipHub | Project plan, feature evidence notes, and the 1 December commit `54579782c8d04f5ffd4be11e12d362a1f81d8d44`, which records a Playwright E2E harness, local Bangers generator, minimap detector, measured caption treatments, and Windows setup script. | Repository and test evidence are private; the commit does not establish that the full E2E suite passed on the target Windows machine. |
 | Zophous Local | Status tracker records an 89-task plan and detailed acceptance notes for the local backend, database, media serving, job recovery, SSE, frontend sync, and tests. | Status tracker and implementation are private. A summary in this portfolio is not a substitute for a public test report. |
-| Insta360 Runtime Observation | Recent commits record ARM64/macOS emulator observation workflows and scripts. | Repository is intentionally private. Do not publish APKs, extracted application files, device logs, or sensitive artifacts. |
-| Insta360 2.37.0 Recovery | APK fingerprint, scoped extraction counts, static native call-path notes, model integrity checks, and media sample provenance were inspected. Documentation explicitly distinguishes static analysis from device runtime verification. | Research repository and binaries are private. No claim of full application reconstruction or original-device parity is supported. |
-| Insta360 Research Workspace | Recent commits record asset metadata, a model byte-reader, and task-register corrections. | Repository is private and requires a sanitized, independently understandable public evidence summary before it can help an external reviewer. |
+| Insta360 Runtime Observation | Latest inspected commit `d8ca47e6fc7c88495726752de43b62de40ef3d29` (29 Nov 2026) adds an observation workflow for a native ARM64 Android emulator on Apple Silicon. | Repository is intentionally private. Do not publish APKs, extracted application files, device logs, or sensitive artifacts. |
+| Insta360 2.37.0 Recovery | Latest inspected commit `93f912faf4bdf985795cdd35ce94dbd1c9629972` (30 Nov 2026) records a packaged-model inventory, manifest comparison, and Hermes bundle identification, in addition to earlier fingerprinting, extraction, static call-path notes, and provenance records. | Research repository and binaries are private. These records do not prove runtime behaviour, full application reconstruction, or original-device parity. |
+| Insta360 Research Workspace | Latest inspected commits through 5 Dec 2026 record resource-identity/path reconciliation, a D06 classification subtask closure while the wider task remains open, and a D10 denominator correction (11 accepted critical paths vs 23 broader ledger rows). Runtime readiness is explicitly blocked pending restoration of the canonical input to the active workspace. | Repository is private. These are bounded internal research records, not a public test report or proof of runtime validation. |
 
 ## 3. Safety, privacy, and provenance rules
 
@@ -56,8 +56,8 @@ The portfolio still has a substantial public-verifiability gap: most of the tech
 
 ## 5. Independent review hand-off
 
-An [external reviewer prompt](./EXTERNAL-REVIEW-PROMPT.md) has been added. It provides the public links, evidence boundaries, a 100-point rubric, and a required response format. It is a hand-off document only; no external AI or human review has been performed or represented as completed.
+The earlier standalone reviewer hand-off prompt has been removed from the public-facing portfolio package because it is process material rather than portfolio evidence. No external AI or human review has been performed or represented as completed.
 
 ## 6. Review status
 
-This is an evidence inventory, not an external AI endorsement and not a 100/100 certification. A genuine external reviewer must be given the public portfolio URL and this evidence register, and their written feedback must be recorded separately. The current candidate README has not replaced the existing main-branch README.
+This is an evidence inventory, not an external AI endorsement and not a 100/100 certification. A genuine external reviewer must be given the public portfolio URL and this evidence register, and their written feedback must be recorded separately. The refreshed candidate README has not replaced the existing main-branch README. The latest commit checks are current to 5 December 2026; private repositories remain inaccessible to public reviewers.
