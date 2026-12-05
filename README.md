@@ -44,7 +44,7 @@ The project uses [OpenClip](https://openclip.app/) as a feature and workflow ref
 
 ### Product areas
 
-The project documentation describes work around importing and organising source videos, finding useful moments and clip candidates, editing clips in a desktop workspace, captions and transcript editing, word-level navigation, vertical reframing, reusable caption styles, and preparing clips for different social platforms.
+The project documentation describes work around importing and organising source videos, finding useful moments and clip candidates, editing clips in a desktop workspace, captions and transcript editing, word-level navigation, vertical reframing, reusable caption styles, and preparing clips for different social platforms. A 1 December 2026 commit also records a Playwright end-to-end harness, a local Bangers suggestion generator, a minimap detector, measured Quiet/Frame caption treatments, and a Windows setup script. These are implementation records, not proof that the full end-to-end suite has passed on a user's Windows machine.
 
 These are project goals and documented feature areas. They should not be interpreted as proof that every feature is complete or production-ready.
 
@@ -99,7 +99,7 @@ Repository: [HusseinAI26/insta360-runtime-obs](https://github.com/HusseinAI26/in
 
 ### Goal and workflow
 
-This repository provides a controlled runtime-observation workflow for comparing an original Insta360 Android application with a rebuilt test APK.
+This repository provides a controlled runtime-observation workflow for comparing an original Insta360 Android application with a rebuilt test APK. The latest inspected repository activity (29 November 2026) adds a macOS-portable observation workflow targeting a native ARM64 Android emulator on Apple Silicon, alongside the existing observation scripts.
 
 A manually triggered GitHub Actions workflow starts an Android emulator on a runner with hardware acceleration. It installs and launches the two supplied APKs separately, then collects diagnostic evidence.
 
@@ -138,6 +138,7 @@ This is a research workspace for examining a supplied Insta360 Android APK, its 
 - Inspection of selected Android resources and native libraries.
 - Static mapping of selected native call paths.
 - Documentation of model and configuration assets.
+- A 30 November 2026 update records a packaged-model inventory, comparison against the APK's internal model manifest, and identification of Hermes bytecode bundles. This remains static package analysis, not proof of runtime behaviour.
 - A recovery manifest to support restoration and integrity checks.
 
 ### Media investigation documented
@@ -183,15 +184,22 @@ The following evidence is available without requesting access to a private repos
 
 **Attribution:** these commits include a Co-Authored-By trailer naming Claude Opus 5.5. They are evidence of work recorded in this repository, not a claim of sole human authorship. AutoClip remains an adaptation/working copy of the upstream project, and the upstream authors retain their credit. The CI result verifies that the recorded workflow passed; it does not prove that every product feature is complete or independently audited.
 
-A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md). An [independent-review prompt](./EXTERNAL-REVIEW-PROMPT.md) is also provided so an external reviewer can assess the same evidence against a consistent rubric. The underlying [facecam-motion tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_facecam_motion.py), [commentary-plan tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_commentary_plan.py), and [render-cache version test](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_render_reuse.py) are directly inspectable. Sanitised public-facing descriptions of the private projects, with explicit evidence boundaries, are in [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md).
+A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md). The underlying [facecam-motion tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_facecam_motion.py), [commentary-plan tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_commentary_plan.py), and [render-cache version test](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_render_reuse.py) are directly inspectable. Sanitised public-facing descriptions of the private projects, with explicit evidence boundaries, are in [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md).
 
 ---
 
-## 6. Additional Insta360 Workspace
+## 6. Insta360 Research Workspace
 
 Repository: [HusseinAI26/Insta360](https://github.com/HusseinAI26/Insta360) · Private
 
-This is an additional Insta360-related repository. Its current README contains only a project heading, so there is not enough repository documentation to make reliable claims about its architecture, completed features, or verification status. It is intentionally not presented as a completed project.
+This private workspace contains structured research records for understanding selected Insta360 application resources and their relationship to documented application functions. Recent commits through 5 December 2026 record:
+
+- Reconciliation of selected APK resource identities and source-inventory paths.
+- Updates to the D06 resource-to-consumer investigation, including a closed identity/path classification subtask while the broader task remains open.
+- Correction of the D10 acceptance denominator: 11 accepted critical paths are kept separate from a broader 23-row evidence ledger.
+- An explicit runtime-readiness blocker: the required canonical input had not yet been restored into the active execution workspace, so the related runtime check had not been performed.
+
+These are bounded research and evidence-management records. They do not establish complete application reconstruction, full runtime compatibility, or a finished recovery. The repository, binaries, detailed paths, hashes, and raw research artefacts remain private.
 
 ---
 
@@ -215,4 +223,4 @@ This page is a project overview, not a claim that every listed project is finish
 
 ---
 
-*Evidence refresh prepared: 5 December 2026. This candidate is under review and has not replaced the current portfolio README.*
+*Evidence refresh: 5 December 2026. This is the prepared submission candidate; it has not yet replaced the main-branch README.*
