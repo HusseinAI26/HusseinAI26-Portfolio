@@ -183,7 +183,7 @@ The following evidence is available without requesting access to a private repos
 
 **Attribution:** these commits include a Co-Authored-By trailer naming Claude Opus 5.5. They are evidence of work recorded in this repository, not a claim of sole human authorship. AutoClip remains an adaptation/working copy of the upstream project, and the upstream authors retain their credit. The CI result verifies that the recorded workflow passed; it does not prove that every product feature is complete or independently audited.
 
-A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md).
+A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md). Sanitised public-facing descriptions of the private projects, with explicit evidence boundaries, are in [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md).
 
 ---
 
