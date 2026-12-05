@@ -42,7 +42,11 @@ The following findings were checked against repository files or commit records d
 - Keep upstream attribution and AI co-author information visible where applicable.
 - A successful CI run proves only that the configured checks in that run passed.
 
-## 4. Current evidence gap
+## 4. Sanitised public summaries added
+
+A separate [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md) file has been added to the review branch. It gives high-level descriptions of ClipHub, Zophous Local, Insta360 Runtime Observation, and Insta360 2.37.0 Recovery Research, while stating what remains private and what evidence would be needed for independent review. It does not include source code, APKs, raw logs, credentials, personal data, or private repository artefacts. These summaries improve context and transparency only; they do not turn private records into publicly reproducible evidence.
+
+## 5. Current evidence gap
 
 The portfolio still has a substantial public-verifiability gap: most of the technically detailed projects are private, while the one public software repository is an adaptation of upstream AutoClip. To improve the portfolio without exposing private material, the next safe step is to prepare small, sanitised public evidence packs for selected projects. Each pack should include only approved architecture summaries, test names and results, screenshots with sensitive data removed, and a clear statement of what was personally implemented versus AI-assisted or upstream-derived.
 
