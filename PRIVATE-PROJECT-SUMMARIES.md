@@ -15,9 +15,11 @@ The descriptions below are based on project documentation and repository records
 
 **Purpose:** A desktop video-editing project focused on turning long-form interviews and podcasts into shorter creator clips.
 
-**Documented engineering areas:** React and TypeScript client, TypeScript server, database migrations, media organisation, transcript and caption workflows, clip editing, reframing, and evidence-led feature development.
+**Documented engineering areas:** React and TypeScript client, TypeScript server, database migrations, media organisation, transcript and caption workflows, clip editing, reframing, and evidence-led feature development. A 1 December 2026 commit adds a Playwright E2E harness, a local Bangers suggestion generator, a minimap detector, measured Quiet/Frame caption treatments, and a Windows setup script.
 
 **Evidence currently available publicly:** A high-level project description only. The source, test harness, feature notes, and supporting media remain private.
+
+**Verification boundary:** The latest commit records the E2E harness and implementation work, but the commit alone does not prove the complete E2E suite passed or that the Windows setup was validated on the target machine.
 
 **What would strengthen public verification:** A redacted architecture diagram, a short demo using material the project owner has rights to publish, and a test report showing the exact command, environment, test count, and result. Do not publish private media, credentials, or third-party assets without permission.
 
@@ -39,7 +41,7 @@ The descriptions below are based on project documentation and repository records
 
 **Purpose:** A controlled Android emulator workflow for collecting comparable application-launch and interface-observation evidence.
 
-**Documented engineering areas:** Manually triggered emulator workflows, separate test runs for supplied APKs, screenshots, UI hierarchy output, activity/window state, selected diagnostic logs, and run summaries.
+**Documented engineering areas:** Manually triggered emulator workflows, separate test runs for supplied APKs, screenshots, UI hierarchy output, activity/window state, selected diagnostic logs, and run summaries. The latest inspected commit (29 November 2026) adds a macOS-portable workflow targeting a native ARM64 Android emulator on Apple Silicon.
 
 **Evidence currently available publicly:** A high-level description only. The repository is intentionally private, and its workflow artefacts are not public.
 
@@ -51,7 +53,7 @@ The descriptions below are based on project documentation and repository records
 
 **Purpose:** A research workspace for static investigation of an Android package and related camera-media formats.
 
-**Documented engineering areas:** Input fingerprinting, archive inventory, scoped extraction, selected resource/native-library inspection, static call-path notes, media-format observations, desktop probes, and provenance/integrity records.
+**Documented engineering areas:** Input fingerprinting, archive inventory, scoped extraction, selected resource/native-library inspection, static call-path notes, media-format observations, desktop probes, and provenance/integrity records. A 30 November 2026 update records a packaged-model inventory, checks against the package's internal model manifest, and identification of Hermes bytecode bundles.
 
 **Evidence currently available publicly:** A high-level description only. The source material, binaries, extracted artefacts, and detailed research notes remain private.
 
@@ -59,13 +61,15 @@ The descriptions below are based on project documentation and repository records
 
 **Status wording:** Static analysis and bounded desktop verification are documented; original-device and camera validation remain open. Do not claim full application reconstruction or complete compatibility.
 
-### Additional Insta360 Research Workspace
+### Insta360 Research Workspace
 
-**Purpose:** An additional private workspace associated with Insta360-related research.
+**Purpose:** A private evidence-led workspace for investigating selected application resources and their relationship to documented application functions.
 
-**Evidence currently available publicly:** Insufficient documentation to make reliable claims about scope, architecture, or completion.
+**Latest documented progress (5 December 2026):** Recent commits record reconciliation of selected resource identities and source-inventory paths, updates to the D06 resource-to-consumer investigation, and correction of the D10 acceptance denominator. The D10 tracker distinguishes 11 accepted critical paths from a broader 23-row evidence ledger. The same record states that runtime validation remains blocked because the canonical input had not yet been restored into the active execution workspace.
 
-**Status wording:** Not presented as a completed project until its purpose and evidence are documented.
+**Evidence currently available publicly:** A high-level description only. The detailed research records, source files, binaries, paths, hashes, and raw artefacts remain private.
+
+**Status wording:** Active research with bounded static evidence and explicit open runtime prerequisites. Do not describe it as a completed reconstruction or verified runtime-compatible implementation.
 
 ## Attribution and disclosure
 
@@ -86,3 +90,8 @@ A reviewer should be able to answer these questions without guessing:
 5. Are the next steps for independent verification specific?
 
 A positive answer to these questions improves portfolio transparency, but it does not create a 100/100 score or replace an independent technical review.
+
+
+## Portfolio refresh note
+
+The summaries above were refreshed against the latest repository commits visible on 5 December 2026. They are deliberately limited to high-level descriptions for private repositories. Commit messages and internal status records are not treated as public test reports, independent verification, or proof of production readiness.
