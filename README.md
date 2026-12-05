@@ -177,13 +177,13 @@ This repository is listed as a working copy / adaptation area. Any specific orig
 
 The following evidence is available without requesting access to a private repository:
 
-- [AutoClip 1.7.0 release/QA commit](https://github.com/HusseinAI26/autoclip-desktop/commit/a8f48d17376f68b8fb75ff7cc1d2d998bde4d5e4): records a render-cache versioning fix, window-layout adjustments, encoder-test updates, CI changes, and a Python wheel build/install check.
+- [AutoClip 1.7.0 QA commit](https://github.com/HusseinAI26/autoclip-desktop/commit/a8f48d17376f68b8fb75ff7cc1d2d998bde4d5e4): records a render-cache versioning fix, window-layout adjustments, encoder-test updates, CI changes, and a Python wheel build/install check.
 - [AutoClip 1.7.0 implementation commit](https://github.com/HusseinAI26/autoclip-desktop/commit/dfa966a5c7110094eeed6892bcd3770d0a48da66): records face-camera detection changes, a shared commentary effect plan for preview/export, multilingual focus-word fallback, log translation work, and CI repair.
-- [GitHub Actions run for the 1.7.0 QA commit](https://github.com/HusseinAI26/autoclip-desktop/actions/runs/46624294228): completed successfully. The backend job passed its red-line checks, package/wheel build and install, and backend checks; the frontend job passed install, lint, typecheck, tests, and production build.
+- [GitHub Actions run for the 1.7.0 QA commit](https://github.com/HusseinAI26/autoclip-desktop/actions/runs/46624294228): both jobs completed successfully. The backend job ran the red-line quality gate, built and installed the Python wheel, then ran six named pytest modules: facecam motion, commentary planning, English logs, commentary layout, stream layout, and caption timing. The frontend job passed dependency installation, lint, typecheck, tests, and production build. This workflow does **not** run the entire backend test directory.
 
 **Attribution:** these commits include a Co-Authored-By trailer naming Claude Opus 5.5. They are evidence of work recorded in this repository, not a claim of sole human authorship. AutoClip remains an adaptation/working copy of the upstream project, and the upstream authors retain their credit. The CI result verifies that the recorded workflow passed; it does not prove that every product feature is complete or independently audited.
 
-A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md). Sanitised public-facing descriptions of the private projects, with explicit evidence boundaries, are in [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md).
+A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md). The underlying [facecam-motion tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_facecam_motion.py), [commentary-plan tests](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_commentary_plan.py), and [render-cache version test](https://github.com/HusseinAI26/autoclip-desktop/blob/main/backend/tests/test_170_render_reuse.py) are directly inspectable. Sanitised public-facing descriptions of the private projects, with explicit evidence boundaries, are in [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md).
 
 ---
 
