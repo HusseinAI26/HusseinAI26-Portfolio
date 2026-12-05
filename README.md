@@ -173,6 +173,18 @@ The public repository's README identifies the upstream AutoClip project and link
 
 This repository is listed as a working copy / adaptation area. Any specific original contribution should be assessed from the commit history and the actual changes in the repository, not from the upstream README. The upstream project and its authors retain their attribution.
 
+### Publicly verifiable engineering evidence
+
+The following evidence is available without requesting access to a private repository:
+
+- [AutoClip 1.7.0 release/QA commit](https://github.com/HusseinAI26/autoclip-desktop/commit/a8f48d17376f68b8fb75ff7cc1d2d998bde4d5e4): records a render-cache versioning fix, window-layout adjustments, encoder-test updates, CI changes, and a Python wheel build/install check.
+- [AutoClip 1.7.0 implementation commit](https://github.com/HusseinAI26/autoclip-desktop/commit/dfa966a5c7110094eeed6892bcd3770d0a48da66): records face-camera detection changes, a shared commentary effect plan for preview/export, multilingual focus-word fallback, log translation work, and CI repair.
+- [GitHub Actions run for the 1.7.0 QA commit](https://github.com/HusseinAI26/autoclip-desktop/actions/runs/46624294228): completed successfully. The backend job passed its red-line checks, package/wheel build and install, and backend checks; the frontend job passed install, lint, typecheck, tests, and production build.
+
+**Attribution:** these commits include a Co-Authored-By trailer naming Claude Opus 5.5. They are evidence of work recorded in this repository, not a claim of sole human authorship. AutoClip remains an adaptation/working copy of the upstream project, and the upstream authors retain their credit. The CI result verifies that the recorded workflow passed; it does not prove that every product feature is complete or independently audited.
+
+A fuller evidence index, including the scope and limits of each item, is in [EVIDENCE-REGISTER.md](./EVIDENCE-REGISTER.md).
+
 ---
 
 ## 6. Additional Insta360 Workspace
@@ -203,4 +215,4 @@ This page is a project overview, not a claim that every listed project is finish
 
 ---
 
-*Last reviewed: 5 December 2026.*
+*Evidence refresh prepared: 5 December 2026. This candidate is under review and has not replaced the current portfolio README.*
