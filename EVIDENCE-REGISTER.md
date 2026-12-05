@@ -54,6 +54,10 @@ A separate [PRIVATE-PROJECT-SUMMARIES.md](./PRIVATE-PROJECT-SUMMARIES.md) file h
 
 The portfolio still has a substantial public-verifiability gap: most of the technically detailed projects are private, while the one public software repository is an adaptation of upstream AutoClip. To improve the portfolio without exposing private material, the next safe step is to prepare small, sanitised public evidence packs for selected projects. Each pack should include only approved architecture summaries, test names and results, screenshots with sensitive data removed, and a clear statement of what was personally implemented versus AI-assisted or upstream-derived.
 
-## 5. Review status
+## 5. Independent review hand-off
+
+An [external reviewer prompt](./EXTERNAL-REVIEW-PROMPT.md) has been added. It provides the public links, evidence boundaries, a 100-point rubric, and a required response format. It is a hand-off document only; no external AI or human review has been performed or represented as completed.
+
+## 6. Review status
 
 This is an evidence inventory, not an external AI endorsement and not a 100/100 certification. A genuine external reviewer must be given the public portfolio URL and this evidence register, and their written feedback must be recorded separately. The current candidate README has not replaced the existing main-branch README.
