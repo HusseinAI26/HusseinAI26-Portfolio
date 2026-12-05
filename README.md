@@ -1,2 +1,206 @@
-# HusseinAI26-Portfolio
-Detailed portfolio of software engineering, AI-assisted development, automation, and Android research projects.
+# HusseinAI26 | Builder Portfolio
+
+**Independent builder focused on practical AI tools, desktop software, media workflows, Android investigation, and local-first automation.**
+
+This portfolio brings together selected projects and research work from my GitHub account. It distinguishes original development, reference-based implementation, private research, and work that is still in progress. The descriptions are based on project documentation currently available in each repository.
+
+- GitHub: [@HusseinAI26](https://github.com/HusseinAI26)
+- X: [@HusseinRasool8](https://x.com/HusseinRasool8)
+
+## At a glance
+
+| Project | Focus | Status | Source visibility |
+|---|---|---|---|
+| [ClipHub](https://github.com/HusseinAI26/cliphub) | Desktop video editing for interviews, podcasts, and creator clips | Active development | Private |
+| [Zophous Local](https://github.com/HusseinAI26/zophous-local) | Local-first creator workstation and automation foundation | Foundation implemented; larger plan remains | Private |
+| [Insta360 Runtime Observation](https://github.com/HusseinAI26/insta360-runtime-obs) | Repeatable Android runtime observation and evidence capture | Research harness documented | Private by design |
+| [Insta360 2.37.0 Recovery Research](https://github.com/HusseinAI26/Insta360-2.37.0-Recovery) | APK and media-format investigation | Static analysis and bounded desktop verification; device work remains open | Private |
+| [AutoClip Desktop](https://github.com/HusseinAI26/autoclip-desktop) | Working copy / desktop adaptation of an existing open-source project | Public; upstream attribution applies | Public |
+| [Insta360 Research Workspace](https://github.com/HusseinAI26/Insta360) | Additional Insta360-related workspace | Not described in detail because its README does not document scope | Private |
+
+> **Access note:** Several source repositories are private. Their high-level summaries are included for portfolio context, but visitors cannot inspect their code unless access is separately granted. Private source code, APKs, credentials, personal data, and restricted research files are not included in this public portfolio.
+
+---
+
+## 1. ClipHub
+
+**A desktop video-editing application for creator content.**
+
+Repository: [HusseinAI26/cliphub](https://github.com/HusseinAI26/cliphub) · Private
+
+### Goal
+
+ClipHub is being developed as a professional desktop editor for turning long-form streamer interviews and podcast recordings into shorter clips. It is an editing application, not a social-media feed or publishing platform.
+
+The project uses [OpenClip](https://openclip.app/) as a feature and workflow reference. The intention is to implement comparable workflows under the ClipHub name and its own interface, rather than reuse OpenClip branding, testimonials, or marketing material.
+
+### Technical structure documented
+
+- **Client:** React and TypeScript.
+- **Server:** TypeScript.
+- **Database:** Drizzle ORM and migration files.
+- **Evidence and planning:** feature-level documentation, per-video notes, a master evidence index, and a data/build plan.
+- **Build workflow:** Bun is documented for dependency installation and project builds.
+
+### Product areas
+
+The project documentation describes work around importing and organising source videos, finding useful moments and clip candidates, editing clips in a desktop workspace, captions and transcript editing, word-level navigation, vertical reframing, reusable caption styles, and preparing clips for different social platforms.
+
+These are project goals and documented feature areas. They should not be interpreted as proof that every feature is complete or production-ready.
+
+### Validation approach
+
+ClipHub uses reference material and recorded evidence to compare its behaviour with selected reference workflows. The repository includes feature notes and video-specific evidence. Larger video files and some image assets are stored outside Git because of their size; a clone of the repository alone is therefore not a complete, ready-to-run copy.
+
+### Current limitations
+
+- The repository is private and not directly reviewable by public visitors.
+- Some binary assets and reference videos are not committed to Git.
+- The project is intended for personal use, not commercial use, according to its data plan.
+- Third-party model and dataset licences, attribution, and voice/likeness consent requirements need to remain attached to the relevant components.
+
+---
+
+## 2. Zophous Local
+
+**A local-first foundation for a creator workstation and automation environment.**
+
+Repository: [HusseinAI26/zophous-local](https://github.com/HusseinAI26/zophous-local) · Private
+
+### Goal
+
+Zophous Local is organised around running creator-oriented tools and workflows locally, with a local backend, persistent data storage, media handling, background jobs, and a desktop-facing interface. Its status tracker records an 89-task plan estimated at approximately 349 hours across three batches.
+
+### Implemented foundation recorded in the status tracker
+
+1. **Environment setup and diagnostics:** setup and diagnostic scripts, checks for core development tools and local services, and hardware and local data-directory checks.
+2. **Backend foundation:** Python backend using Starlette, a local health endpoint, structured request logging, and environment-based configuration.
+3. **Database:** SQLite, SQLModel data models, Alembic migrations, workspace-scoped records, and startup migration/seed handling.
+4. **Media file handling:** local media storage and browser-accessible serving, HTTP range responses for video seeking, path validation, traversal protection, ETag, and content-type handling.
+5. **Background processing:** job queue and worker, CPU/GPU task lanes, recovery after worker interruption, cancellation and retry handling, and server-sent events for progress updates.
+6. **Desktop development workflow:** local runner for the API, worker, and Vite client, with a browser-facing interface connected to the local backend.
+7. **Shared composition format:** JSON schema generated from backend models, validation, and migration support for saved compositions.
+
+### Testing and evidence
+
+The status tracker records automated Python tests, Node tests, frontend builds, API checks, media-range tests, and job-recovery tests for completed foundation tasks. It also records limitations and items deliberately left for later tasks.
+
+### Current status
+
+The foundation is documented as implemented, but the overall project plan is larger than the completed foundation. Integrations that require personal API credentials, developer accounts, or external domains are kept separate from tasks that can be completed locally.
+
+---
+
+## 3. Insta360 Runtime Observation Harness
+
+**A repeatable way to observe Android application behaviour in an emulator.**
+
+Repository: [HusseinAI26/insta360-runtime-obs](https://github.com/HusseinAI26/insta360-runtime-obs) · Private by design
+
+### Goal and workflow
+
+This repository provides a controlled runtime-observation workflow for comparing an original Insta360 Android application with a rebuilt test APK.
+
+A manually triggered GitHub Actions workflow starts an Android emulator on a runner with hardware acceleration. It installs and launches the two supplied APKs separately, then collects diagnostic evidence.
+
+### Evidence collected
+
+- Screenshots at defined points after launch.
+- Android UI hierarchy files.
+- Activity and window-state information.
+- Selected logcat output.
+- A run summary and execution log.
+- Separate evidence folders for the original application and the rebuilt application.
+
+The workflow is designed to upload its evidence even when an installation or launch step fails, so unsuccessful runs can still be investigated.
+
+### Safety and scope
+
+This repository is explicitly marked private in its own README and must remain private. Its documented scope is observation only. It does not contain a workflow for dumping, Frida instrumentation, unpacking, or decompiling the application. APKs are supplied to the workflow through download URLs rather than committed to Git.
+
+---
+
+## 4. Insta360 2.37.0 Recovery Research
+
+**Static investigation of an Android APK and related camera-media formats.**
+
+Repository: [HusseinAI26/Insta360-2.37.0-Recovery](https://github.com/HusseinAI26/Insta360-2.37.0-Recovery) · Private
+
+### Goal
+
+This is a research workspace for examining a supplied Insta360 Android APK, its packaged resources, selected native components, and related media-format behaviour. The work is separated into APK recovery and media recovery so that evidence from different sources is not mixed together.
+
+### APK investigation documented
+
+- Input APK fingerprinting and SHA-256 verification.
+- A catalog of APK archive entries.
+- Scoped extraction with recorded file hashes.
+- Inspection of selected Android resources and native libraries.
+- Static mapping of selected native call paths.
+- Documentation of model and configuration assets.
+- A recovery manifest to support restoration and integrity checks.
+
+### Media investigation documented
+
+- INSV and INSP file structures.
+- Metadata, timing, stream, and auxiliary-data observations.
+- Static code references related to media parsing.
+- Desktop probes and format experiments.
+- Sample provenance and verification records.
+- A separation between observed behaviour, reconstructed behaviour, and hypotheses.
+
+### Evidence boundaries and remaining work
+
+The project documentation explicitly distinguishes static findings and desktop experiments from original-device runtime verification. Some media samples and synthetic tests help investigate specific structures, but they do not prove complete compatibility with the original application.
+
+Open work includes testing on the target Android device and camera, validating real capture and transfer workflows, and checking cases that require genuine device, camera, accessory, or service access.
+
+### Privacy and intellectual-property boundary
+
+The repository remains private. It contains research material and references to supplied application binaries and extracted artifacts. This public portfolio gives only a high-level description and does not redistribute those files.
+
+---
+
+## 5. AutoClip Desktop
+
+**A public working copy / desktop adaptation of an existing open-source project.**
+
+Repository: [HusseinAI26/autoclip-desktop](https://github.com/HusseinAI26/autoclip-desktop) · Public
+
+Upstream project: [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+The public repository's README identifies the upstream AutoClip project and links to its releases and documentation. For that reason, this portfolio does **not** claim that I created the original AutoClip product or its underlying code.
+
+This repository is listed as a working copy / adaptation area. Any specific original contribution should be assessed from the commit history and the actual changes in the repository, not from the upstream README. The upstream project and its authors retain their attribution.
+
+---
+
+## 6. Additional Insta360 Workspace
+
+Repository: [HusseinAI26/Insta360](https://github.com/HusseinAI26/Insta360) · Private
+
+This is an additional Insta360-related repository. Its current README contains only a project heading, so there is not enough repository documentation to make reliable claims about its architecture, completed features, or verification status. It is intentionally not presented as a completed project.
+
+---
+
+## Engineering and development approach
+
+Across these projects, the recurring approach is:
+
+- Break large goals into documented tasks and phases.
+- Keep implementation notes and evidence close to the code.
+- Use automated tests and repeatable checks where practical.
+- Record limitations instead of presenting assumptions as verified results.
+- Separate original observations from reconstructed behaviour and hypotheses.
+- Keep private binaries, credentials, and sensitive research material out of public repositories.
+- Track third-party licences, attribution, and consent requirements.
+
+AI coding tools are part of the development workflow, but generated output is not treated as verified simply because an AI tool produced it. Test results, source inspection, and recorded evidence are used to assess whether a task is actually complete.
+
+## Transparency
+
+This page is a project overview, not a claim that every listed project is finished or publicly reproducible. Some work is ongoing, some repositories are private, and some projects depend on external hardware or assets. The status and limitations above are included so reviewers can distinguish implemented foundations from planned or unverified work.
+
+---
+
+*Last reviewed: 5 December 2026.*
